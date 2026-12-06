@@ -1,0 +1,38 @@
+.sidebar {
+  width: 230px;
+  min-width: 230px;
+  background-color: #fff5f7;
+  padding: 25px 15px;
+  border-right: 1px solid #f3dce3;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar nav a {
+  text-decoration: none;
+  color: #6d5961;
+  padding: 13px 15px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: background-color 0.2s ease;
+}
+
+.sidebar nav a:hover {
+  background-color: #f8e3e9;
+}
+
+.sidebar nav a.active {
+  background-color: #edcbd7;
+  color: #873e5b;
+  font-weight: bold;
+}
+
+.sidebar nav a span {
+  font-size: 19px;
+}

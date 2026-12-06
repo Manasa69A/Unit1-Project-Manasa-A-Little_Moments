@@ -1,0 +1,30 @@
+/* Displays memory cards in a responsive grid */
+.memory-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 25px;
+}
+
+/* Styles the message shown when the Gallery is empty */
+.no-memories {
+  color: #88757d;
+  background-color: #fff5f7;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Tablet layout */
+@media (max-width: 900px) {
+  .memory-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .memory-list {
+    grid-template-columns: 1fr;
+  }
+}

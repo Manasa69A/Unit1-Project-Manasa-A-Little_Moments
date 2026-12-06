@@ -1,0 +1,17 @@
+.app-header {
+  background-color: #fff5f7;
+  padding: 20px 30px;
+  border-bottom: 1px solid #f3dce3;
+}
+
+.app-header h1 {
+  color: #a65d78;
+  margin: 0;
+  font-size: 28px;
+}
+
+.app-header p {
+  color: #777;
+  margin: 6px 0 0;
+  font-size: 14px;
+}

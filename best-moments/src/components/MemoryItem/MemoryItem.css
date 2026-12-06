@@ -1,0 +1,44 @@
+/* Styles one memory card */
+.memory-item {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease;
+}
+
+/* Adds a small movement effect when hovering over a card */
+.memory-item:hover {
+  transform: translateY(-4px);
+}
+
+/* Styles the memory photo */
+.memory-item-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Adds spacing inside the memory card */
+.memory-item-content {
+  padding: 16px;
+}
+
+/* Styles the memory title */
+.memory-item-content h3 {
+  color: #9d526f;
+  margin: 0 0 10px;
+}
+
+/* Styles the memory description */
+.memory-item-content p {
+  color: #75666c;
+  line-height: 1.6;
+}
+
+/* Styles the memory date */
+.memory-date {
+  color: #a65d78;
+  font-size: 13px;
+}

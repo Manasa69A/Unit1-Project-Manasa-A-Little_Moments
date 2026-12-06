@@ -1,0 +1,81 @@
+.gallery-page {
+  width: 100%;
+}
+
+.welcome-card {
+  background-color: #fff0f4;
+  padding: 25px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.welcome-profile {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.gallery-profile-photo,
+.gallery-photo-placeholder {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.gallery-photo-placeholder {
+  background-color: #f5dce5;
+  color: #a65d78;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 35px;
+}
+
+.welcome-subtitle {
+  color: #a65d78;
+  margin: 0 0 8px;
+}
+
+.welcome-profile h2 {
+  color: #9d526f;
+  margin: 0 0 8px;
+}
+
+.welcome-profile p:last-child {
+  color: #75666c;
+}
+
+.add-memory-button {
+  background-color: #c77e9b;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.add-memory-button:hover {
+  background-color: #a95e7c;
+}
+
+.memories-section {
+  margin-top: 35px;
+}
+
+.memories-section h2 {
+  color: #9d526f;
+}
+
+.memories-section p {
+  color: #777;
+}
+
+.empty-gallery {
+  text-align: center;
+  padding: 40px 20px;
+}

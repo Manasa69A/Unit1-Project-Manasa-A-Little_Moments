@@ -1,0 +1,126 @@
+.memory-page {
+  display: flex;
+  justify-content: center;
+  padding: 25px;
+}
+
+.memory-card {
+  width: 100%;
+  max-width: 600px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.memory-card h2 {
+  text-align: center;
+  color: #a65d78;
+  margin-top: 0;
+}
+
+.memory-description {
+  text-align: center;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.memory-photo-upload {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.memory-photo-placeholder {
+  width: 130px;
+  height: 110px;
+  margin: auto;
+  background-color: #fff0f4;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #b16c88;
+  font-size: 25px;
+}
+
+.memory-photo-placeholder p {
+  font-size: 13px;
+}
+
+.memory-preview {
+  width: 180px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.memory-photo-upload input {
+  display: block;
+  margin: 12px auto;
+  max-width: 100%;
+}
+
+.memory-form-group {
+  margin-bottom: 20px;
+}
+
+.memory-form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #66545c;
+  font-weight: bold;
+}
+
+.memory-form-group input,
+.memory-form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e5cbd4;
+  border-radius: 8px;
+  outline: none;
+}
+
+.memory-form-group textarea {
+  resize: vertical;
+}
+
+.memory-form-group input:focus,
+.memory-form-group textarea:focus {
+  border-color: #c77e9b;
+  box-shadow: 0 0 0 2px rgba(199, 126, 155, 0.15);
+}
+
+.memory-form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.memory-cancel-button,
+.memory-save-button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.memory-cancel-button {
+  background-color: #f1e9ec;
+  color: #66545c;
+}
+
+.memory-save-button {
+  background-color: #c77e9b;
+  color: white;
+}
+
+.memory-save-button:hover {
+  background-color: #a95e7c;
+}
+
+.memory-cancel-button:hover {
+  background-color: #e6d9df;
+}
