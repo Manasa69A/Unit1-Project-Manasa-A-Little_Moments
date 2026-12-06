@@ -20,3 +20,23 @@
   background-color: #fffafb;
   min-width: 0;
 }
+
+/* Tablet screen adjustments */
+@media (max-width: 1023px) {
+  .app-content {
+    padding: 22px;
+  }
+}
+
+/* Mobile screen adjustments */
+@media (max-width: 600px) {
+  .app-body {
+    /* Main content takes the full available width */
+    display: block;
+  }
+
+  .app-content {
+    width: 100%;
+    padding: 15px;
+  }
+}

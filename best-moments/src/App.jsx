@@ -21,14 +21,23 @@ function App() {
   // Stores all memories added by the user
   const [memories, setMemories] = useState([])
 
+  // Tracks whether the mobile navigation menu is open
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
+
   return (
     <div className="app-layout">
 
-      <Header />
+       
+      <Header 
+        onMenuClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+      />
 
       <div className="app-body">
-
-        <Sidebar />
+        
+        <Sidebar 
+          isOpen={isMobileMenuOpen}
+          onClose={() => setIsMobileMenuOpen(false)}
+        />
 
         <main className="app-content">
 

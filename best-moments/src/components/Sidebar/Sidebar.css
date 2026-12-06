@@ -1,3 +1,4 @@
+/* Desktop sidebar */
 .sidebar {
   width: 230px;
   min-width: 230px;
@@ -6,12 +7,14 @@
   border-right: 1px solid #f3dce3;
 }
 
+/* Navigation links arranged vertically */
 .sidebar nav {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
 
+/* Individual navigation links */
 .sidebar nav a {
   text-decoration: none;
   color: #6d5961;
@@ -23,10 +26,12 @@
   transition: background-color 0.2s ease;
 }
 
+/* Hover effect */
 .sidebar nav a:hover {
   background-color: #f8e3e9;
 }
 
+/* Highlights the currently selected page */
 .sidebar nav a.active {
   background-color: #edcbd7;
   color: #873e5b;
@@ -35,4 +40,52 @@
 
 .sidebar nav a span {
   font-size: 19px;
+}
+
+/* Tablet sidebar */
+@media (min-width: 601px) and (max-width: 1023px) {
+  .sidebar {
+    width: 190px;
+    min-width: 190px;
+    padding: 20px 10px;
+  }
+
+  .sidebar nav a {
+    padding: 12px 10px;
+    font-size: 14px;
+  }
+}
+
+/* Mobile sidebar */
+@media (max-width: 600px) {
+  .sidebar {
+    /* Place the menu over the page instead of beside it */
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 260px;
+    min-width: 260px;
+    z-index: 1001;
+
+    /* Hide menu outside the left side of the screen */
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+  }
+
+  /* Slide the sidebar into view when opened */
+  .sidebar.sidebar-open {
+    transform: translateX(0);
+  }
+
+  /* Dark transparent background behind the menu */
+  .sidebar-backdrop {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 1000;
+  }
 }

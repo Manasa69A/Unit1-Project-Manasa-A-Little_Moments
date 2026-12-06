@@ -1,17 +1,54 @@
+/* Main header styling */
 .app-header {
   background-color: #fff5f7;
   padding: 20px 30px;
   border-bottom: 1px solid #f3dce3;
+
+  /* Places the menu button and title next to each other */
+  display: flex;
+  align-items: center;
+  gap: 15px;
 }
 
+/* Application title */
 .app-header h1 {
   color: #a65d78;
   margin: 0;
   font-size: 28px;
 }
 
+/* Header subtitle */
 .app-header p {
   color: #777;
   margin: 6px 0 0;
   font-size: 14px;
+}
+
+/* Hide hamburger button on desktop */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #a65d78;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+/* Show hamburger button on mobile */
+@media (max-width: 600px) {
+  .app-header {
+    padding: 15px;
+  }
+
+  .app-header h1 {
+    font-size: 22px;
+  }
+
+  .app-header p {
+    font-size: 12px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
 }

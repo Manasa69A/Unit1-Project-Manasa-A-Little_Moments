@@ -1,31 +1,50 @@
 import { NavLink } from 'react-router-dom'
 import './Sidebar.css'
 
-function Sidebar() {
+// Receives menu status and close function from App.jsx
+function Sidebar({ isOpen, onClose }) {
   return (
-    <aside className="sidebar">
-      <nav>
-        <NavLink to="/" end>
-          <span>⌂</span> Home
-        </NavLink>
+    <>
+      {/* Dark background shown when mobile menu is open */}
+      {isOpen && (
+        <button
+          type="button"
+          className="sidebar-backdrop"
+          onClick={onClose}
+          aria-label="Close navigation menu"
+        />
+      )}
 
-        <NavLink to="/profile">
-          <span>♡</span> Baby Profile
-        </NavLink>
+      {/* Adds sidebar-open class when the menu is opened */}
+      <aside className={`sidebar ${isOpen ? 'sidebar-open' : ''}`}>
 
-        <NavLink to="/gallery">
-          <span>▧</span> Gallery
-        </NavLink>
+        <nav>
 
-        <NavLink to="/add-memory">
-          <span>＋</span> Add Memory
-        </NavLink>
+          {/* Each link navigates to a page and closes the mobile menu */}
+          <NavLink to="/" end onClick={onClose}>
+            <span>⌂</span> Home
+          </NavLink>
 
-        <NavLink to="/about">
-          <span>ⓘ</span> About
-        </NavLink>
-      </nav>
-    </aside>
+          <NavLink to="/profile" onClick={onClose}>
+            <span>♡</span> Baby Profile
+          </NavLink>
+
+          <NavLink to="/gallery" onClick={onClose}>
+            <span>▧</span> Gallery
+          </NavLink>
+
+          <NavLink to="/add-memory" onClick={onClose}>
+            <span>＋</span> Add Memory
+          </NavLink>
+
+          <NavLink to="/about" onClick={onClose}>
+            <span>ⓘ</span> About
+          </NavLink>
+
+        </nav>
+
+      </aside>
+    </>
   )
 }
 
