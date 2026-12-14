@@ -24,7 +24,8 @@ function BabyProfile({ onProfileSave }) {
 
     const babyProfile = {
         babyName,
-     dateOfBirth,
+        dateOfBirth,
+        photo,
         photoPreview
    }
 

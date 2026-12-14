@@ -77,6 +77,14 @@ function App() {
                 <Gallery
                   babyProfile={babyProfile}
                   memories={memories}
+                  onMemoryDelete={(memoryId) => {
+                   // Keeps every memory except the one selected for deletion
+                   setMemories((previousMemories) =>
+                     previousMemories.filter(
+                       (memory) => memory.id !== memoryId
+                      )
+                    )
+                  }}
                 />
               }
             />

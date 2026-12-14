@@ -42,3 +42,20 @@
   color: #a65d78;
   font-size: 13px;
 }
+
+/* Delete button styling */
+.delete-button {
+  background-color: #d96b7b;
+  color: white;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 6px;
+  margin-top: 15px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Changes button color when the user hovers */
+.delete-button:hover {
+  background-color: #b94c60;
+}

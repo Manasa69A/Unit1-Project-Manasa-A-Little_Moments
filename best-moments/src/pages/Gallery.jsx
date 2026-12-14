@@ -6,8 +6,13 @@ import MemoryList from '../components/MemoryList/MemoryList'
 import './Gallery.css'
 
 // Receives baby profile and memories from App.jsx
-function Gallery({ babyProfile, memories }) {
-
+function Gallery({ babyProfile, memories, onMemoryDelete }) {
+  
+  // Sends the selected memory ID to the App component
+  function onDelete(memoryId) {
+      onMemoryDelete(memoryId)
+  }
+  
   const navigate = useNavigate()
 
   return (
@@ -77,7 +82,10 @@ function Gallery({ babyProfile, memories }) {
 
         <h2>Your Baby's Memories</h2>
 
-        <MemoryList memories={memories} />
+        <MemoryList 
+         memories={memories} 
+         onDelete={onDelete}
+        />
 
       </div>
 

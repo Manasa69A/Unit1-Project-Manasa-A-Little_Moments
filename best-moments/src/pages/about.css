@@ -1,0 +1,56 @@
+/* Main About page container */
+.about-page {
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 30px;
+  background-color: #fff5f7;
+  border-radius: 12px;
+}
+
+/* Main heading */
+.about-page h2 {
+  color: #a65d78;
+  margin-bottom: 20px;
+}
+
+/* Introduction paragraph */
+.about-intro {
+  color: #6d5961;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* Features section */
+.about-section {
+  margin-top: 30px;
+}
+
+.about-section h3 {
+  color: #a65d78;
+}
+
+.about-section ul {
+  padding-left: 25px;
+  line-height: 2;
+  color: #6d5961;
+}
+
+/* Closing message */
+.about-message {
+  margin-top: 30px;
+  color: #a65d78;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Adjust spacing for mobile screens */
+@media (max-width: 600px) {
+  .about-page {
+    padding: 20px;
+    margin: 10px auto;
+  }
+
+  .about-intro {
+    font-size: 15px;
+  }
+}

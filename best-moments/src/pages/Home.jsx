@@ -35,10 +35,10 @@ function Home() {
       </div>
 
       <div className="home-image">
-        <img
+        {/* <img
           src="/baby-welcome.jpg"
           alt="A peaceful baby resting on a soft blanket"
-        />
+        /> */}
       </div>
 
     </section>
