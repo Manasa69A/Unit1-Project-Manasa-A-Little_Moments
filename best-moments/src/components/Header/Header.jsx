@@ -17,7 +17,7 @@ function Header({ onMenuClick }) {
 
       {/* Application title and subtitle */}
       <div>
-        <h1>Little Moments</h1>
+        <h1>Little Moments<div className="header-heart">♡</div></h1>
         <p>Every little moment becomes a beautiful memory.</p>
       </div>
 
